@@ -51,7 +51,7 @@ Sistem Penilaian Mahasiswa membantu dosen atau asisten mencatat nilai tugas, UTS
 |:---:|:---:|
 | ![Rekap Kelas](tangkapan/rekap-kelas.png) | ![Tambah Mahasiswa](tangkapan/tambah-mahasiswa.png) |
 
-## Fitur
+---
 
 | Fitur | Keterangan |
 |-------|------------|
@@ -136,7 +136,29 @@ Nilai Akhir = (30% x Tugas) + (35% x UTS) + (35% x UAS)
 | D | 50 – < 60 | Kurang |
 | E | < 50 | Sangat kurang |
 
-## Struktur Proyek
+Program untuk mengelola data mahasiswa, **menghitung nilai akhir berbobot** secara otomatis, dan **mengonversinya menjadi huruf mutu**. Data disimpan sementara di memori selama program berjalan.
+
+Tersedia dalam **dua tampilan**: 🖥️ GUI (Swing) dan ⌨️ konsol.
+
+## ✨ Fitur
+
+| Ikon | Fitur | Keterangan |
+|:---:|---|---|
+| ➕ | Tambah mahasiswa | Nama, NIM, nilai tugas, UTS, dan UAS |
+| ✅ | Validasi input | Nilai harus 0 sampai 100, NIM tidak boleh ganda |
+| 🧮 | Hitung otomatis | Nilai akhir berbobot dan huruf mutu A sampai E |
+| 📋 | Tabel daftar | Huruf mutu diberi warna agar mudah dibaca |
+| 📊 | Rekap kelas | Jumlah, rata-rata, nilai tertinggi, dan terendah |
+| 🗑️ | Hapus data | Hapus baris terpilih (versi GUI) |
+
+## 🧠 Konsep OOP yang Diterapkan
+
+- 🧱 **Class & Object**: `Mahasiswa` sebagai cetak biru data
+- 🔒 **Encapsulation**: atribut `private`, akses lewat getter dan setter
+- 🏗️ **Constructor**: atribut langsung terisi saat objek dibuat
+- ⚙️ **Method**: `hitungNilaiAkhir()` dan `hitungGrade()`
+
+## 📁 Struktur Proyek
 
 ```
 SistemPenilaianMahasiswa/
