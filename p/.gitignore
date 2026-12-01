@@ -1,0 +1,9 @@
+# Hasil kompilasi Java (dibuat ulang dengan javac)
+*.class
+
+# File IDE dan sistem operasi
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
