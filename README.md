@@ -45,11 +45,11 @@ Sistem Penilaian Mahasiswa membantu dosen atau asisten mencatat nilai tugas, UTS
 
 | Dashboard | Data Mahasiswa |
 |:---:|:---:|
-| ![Dashboard](p/tangkapan/tangkapan/dashboard.png) | ![Data Mahasiswa](p/tangkapan/tangkapan/data-mahasiswa.png) |
+| ![Dashboard](p/tangkapan/dashboard.png) | ![Data Mahasiswa](p/tangkapan/data-mahasiswa.png) |
 
 | Rekap Kelas | Tambah Mahasiswa |
 |:---:|:---:|
-| ![Rekap Kelas](p/tangkapan/tangkapan/rekap-kelas.png) | ![Tambah Mahasiswa](p/tangkapan/tangkapan/tambah-mahasiswa.png) |
+| ![Rekap Kelas](p/tangkapan/rekap-kelas.png) | ![Tambah Mahasiswa](p/tangkapan/tambah-mahasiswa.png) |
 
 ---
 
