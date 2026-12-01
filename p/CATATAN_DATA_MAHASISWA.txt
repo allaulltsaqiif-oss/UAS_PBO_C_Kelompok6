@@ -1,0 +1,74 @@
+CATATAN DATA MAHASISWA
+Sistem Penilaian Mahasiswa — Kelompok 6
+Fakultas MIPA, Universitas Syiah Kuala
+
+ANGGOTA KELOMPOK
+1. Al Aul Tsaqif       (250810701100034)
+2. M Farras Munawwir   (250810701100004)
+3. Imam Assadiq        (250810701100079)
+4. Syella Zikra Arifa  (250810701100014)
+
+Catatan ini berisi DATA CONTOH untuk dimasukkan melalui menu "Tambah Mahasiswa".
+Data pada catatan ini belum otomatis dimuat ke aplikasi.
+
+RUMUS:
+Nilai Akhir = (30% x Tugas) + (35% x UTS) + (35% x UAS)
+
+DATA CONTOH
+
+1. Nama  : Andi Pratama
+   NIM   : 250810701100101
+   Tugas : 85
+   UTS   : 78
+   UAS   : 80
+   Hitung: (85 x 0,30) + (78 x 0,35) + (80 x 0,35)
+         = 25,50 + 27,30 + 28,00
+         = 80,80
+   Grade : A — Sangat baik
+
+2. Nama  : Siti Rahma
+   NIM   : 250810701100102
+   Tugas : 75
+   UTS   : 72
+   UAS   : 76
+   Hitung: 22,50 + 25,20 + 26,60 = 74,30
+   Grade : B — Baik
+
+3. Nama  : Budi Santoso
+   NIM   : 250810701100103
+   Tugas : 68
+   UTS   : 65
+   UAS   : 70
+   Hitung: 20,40 + 22,75 + 24,50 = 67,65
+   Grade : C — Cukup
+
+4. Nama  : Nabila Putri
+   NIM   : 250810701100104
+   Tugas : 55
+   UTS   : 58
+   UAS   : 52
+   Hitung: 16,50 + 20,30 + 18,20 = 55,00
+   Grade : D — Kurang
+
+5. Nama  : Rizky Maulana
+   NIM   : 250810701100105
+   Tugas : 40
+   UTS   : 45
+   UAS   : 48
+   Hitung: 12,00 + 15,75 + 16,80 = 44,55
+   Grade : E — Sangat kurang
+
+REKAP DATA CONTOH
+Jumlah mahasiswa : 5
+Rata-rata        : 64,46
+Nilai tertinggi  : 80,80 (Andi Pratama)
+Nilai terendah   : 44,55 (Rizky Maulana)
+
+CARA MEMASUKKAN DATA
+1. Jalankan aplikasi dengan `java Main`.
+2. Klik tombol "Tambah Mahasiswa".
+3. Masukkan data mahasiswa satu per satu sesuai catatan.
+4. Pastikan NIM setiap mahasiswa berbeda.
+5. Periksa kartu ringkasan dan peringkat di Dashboard, tabel di Data Mahasiswa, serta statistik di Rekap Kelas.
+
+Catatan: data aplikasi hanya tersimpan selama program berjalan, sesuai spesifikasi README awal.
