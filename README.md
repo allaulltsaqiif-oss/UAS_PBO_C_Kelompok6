@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="ikon.png" alt="Ikon Sistem Penilaian Mahasiswa" width="110">
+<img src="p/ikon.png" alt="Ikon Sistem Penilaian Mahasiswa" width="110">
 
 # Sistem Penilaian Mahasiswa
 
@@ -45,11 +45,11 @@ Sistem Penilaian Mahasiswa membantu dosen atau asisten mencatat nilai tugas, UTS
 
 | Dashboard | Data Mahasiswa |
 |:---:|:---:|
-| ![Dashboard](tangkapan/dashboard.png) | ![Data Mahasiswa](tangkapan/data-mahasiswa.png) |
+| ![Dashboard](p/tangkapan/tangkapan/dashboard.png) | ![Data Mahasiswa](p/tangkapan/tangkapan/data-mahasiswa.png) |
 
 | Rekap Kelas | Tambah Mahasiswa |
 |:---:|:---:|
-| ![Rekap Kelas](tangkapan/rekap-kelas.png) | ![Tambah Mahasiswa](tangkapan/tambah-mahasiswa.png) |
+| ![Rekap Kelas](p/tangkapan/tangkapan/rekap-kelas.png) | ![Tambah Mahasiswa](p/tangkapan/tangkapan/tambah-mahasiswa.png) |
 
 ---
 
